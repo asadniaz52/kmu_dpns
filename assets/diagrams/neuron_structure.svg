@@ -1,0 +1,15 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Neuron outline -->
+  <circle cx="20" cy="50" r="10" fill="none" stroke="#BBBBBB" stroke-width="2"/>
+  <circle cx="20" cy="50" r="3" fill="none" stroke="#BBBBBB" stroke-width="2"/>
+  <!-- Dendrites -->
+  <path d="M12 45 L5 40 M12 55 L5 60 M20 38 L20 30 M28 45 L35 40" stroke="#BBBBBB" stroke-width="2" stroke-linecap="round"/>
+  <!-- Axon -->
+  <path d="M30 50 L85 50" stroke="#BBBBBB" stroke-width="2"/>
+  <!-- Myelin Sheaths -->
+  <rect x="35" y="46" width="12" height="8" rx="2" fill="none" stroke="#BBBBBB" stroke-width="2"/>
+  <rect x="52" y="46" width="12" height="8" rx="2" fill="none" stroke="#BBBBBB" stroke-width="2"/>
+  <rect x="69" y="46" width="12" height="8" rx="2" fill="none" stroke="#BBBBBB" stroke-width="2"/>
+  <!-- Axon terminals -->
+  <path d="M85 50 L95 40 M85 50 L95 60 M85 50 L96 50" stroke="#BBBBBB" stroke-width="2" stroke-linecap="round"/>
+</svg>

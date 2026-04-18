@@ -1,0 +1,81 @@
+name: kmu_dpns
+description: KMU Digital Practical Notebook System — A structured platform for medical students.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Dependency Injection
+  get_it: ^8.0.2
+
+  # Firebase
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.4
+  cloud_firestore: ^5.5.3
+  firebase_storage: ^12.3.5
+
+  # Drawing / Canvas
+  perfect_freehand: ^2.0.1
+
+  # Rich Text Editor
+  flutter_quill: ^11.5.0
+
+  # Local Storage (Offline)
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Network
+  internet_connection_checker_plus: ^2.6.0
+
+  # Image
+  image_picker: ^1.1.2
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.3
+
+  # UI
+  flutter_svg: ^2.0.17
+  cached_network_image: ^3.4.1
+  lottie: ^3.3.1
+  shimmer: ^3.0.0
+  flutter_colorpicker: ^1.1.0
+  gap: ^3.0.1
+  google_fonts: ^6.2.1
+
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/templates/
+    - assets/diagrams/
